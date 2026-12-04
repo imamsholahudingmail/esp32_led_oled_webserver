@@ -36,6 +36,9 @@ ESP32 OLED Animation Guide — SSD1306 Wiring, WiFi & WebSerial (2026)
 
 [oledanimationmaker.com](<https://www.oledanimationmaker.com/blog/esp32-oled-animation-guide.html?utm_source=chatgpt.com>)
 
+<img width="736" height="526" alt="image" src="https://github.com/user-attachments/assets/1156fd4d-423c-4ccf-bf1b-2941a5216970" />
+
+
 ## 2. Library yang diperlukan
 
 Install melalui Arduino IDE Library Manager:
